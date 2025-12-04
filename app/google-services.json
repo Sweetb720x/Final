@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "701059598242",
+    "project_id": "objetos-perdidos-u",
+    "storage_bucket": "objetos-perdidos-u.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:701059598242:android:e89866e2332678f35c54fb",
+        "android_client_info": {
+          "package_name": "com.example.lostandfoundboard"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBUZme3nLnt6GWzaf7WrTlcCp0sBXqC780"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
